@@ -1,0 +1,40 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATmega328P"</DEVICE>
+ <WORKING_DIR>C:\Users\kevin\Documents\Atmel Studio\7.0\LAB 2-Micros\LAB 2-Micros\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\kevin\Documents\Atmel Studio\7.0\LAB 2-Micros\LAB 2-Micros\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m328Pdef.inc</FILE>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\M328PDEF.INC</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\kevin\Documents\Atmel Studio\7.0\LAB 2-Micros\LAB 2-Micros\Debug\LAB 2-Micros.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>LAB 2-Micros.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>LAB 2-Micros.map</FILE>
+  <FILE>LAB 2-Micros.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <START><FILE>C:\Users\kevin\Documents\Atmel Studio\7.0\LAB 2-Micros\LAB 2-Micros\main.asm</FILE><LINE>61</LINE></START>
+  <TABLE7SEG><FILE>C:\Users\kevin\Documents\Atmel Studio\7.0\LAB 2-Micros\LAB 2-Micros\main.asm</FILE><LINE>52</LINE></TABLE7SEG>
+  <MOSTRAR_DISPLAY><FILE>C:\Users\kevin\Documents\Atmel Studio\7.0\LAB 2-Micros\LAB 2-Micros\main.asm</FILE><LINE>192</LINE></MOSTRAR_DISPLAY>
+  <MAIN_LOOP><FILE>C:\Users\kevin\Documents\Atmel Studio\7.0\LAB 2-Micros\LAB 2-Micros\main.asm</FILE><LINE>107</LINE></MAIN_LOOP>
+  <INCREMENTAR><FILE>C:\Users\kevin\Documents\Atmel Studio\7.0\LAB 2-Micros\LAB 2-Micros\main.asm</FILE><LINE>152</LINE></INCREMENTAR>
+  <DECREMENTAR><FILE>C:\Users\kevin\Documents\Atmel Studio\7.0\LAB 2-Micros\LAB 2-Micros\main.asm</FILE><LINE>172</LINE></DECREMENTAR>
+  <DELAY_100MS><FILE>C:\Users\kevin\Documents\Atmel Studio\7.0\LAB 2-Micros\LAB 2-Micros\main.asm</FILE><LINE>205</LINE></DELAY_100MS>
+  <INCREMENTAR_COUNTER><FILE>C:\Users\kevin\Documents\Atmel Studio\7.0\LAB 2-Micros\LAB 2-Micros\main.asm</FILE><LINE>145</LINE></INCREMENTAR_COUNTER>
+  <ANTIRREBOTE><FILE>C:\Users\kevin\Documents\Atmel Studio\7.0\LAB 2-Micros\LAB 2-Micros\main.asm</FILE><LINE>223</LINE></ANTIRREBOTE>
+  <ESPERA_INC><FILE>C:\Users\kevin\Documents\Atmel Studio\7.0\LAB 2-Micros\LAB 2-Micros\main.asm</FILE><LINE>163</LINE></ESPERA_INC>
+  <ESPERA_DEC><FILE>C:\Users\kevin\Documents\Atmel Studio\7.0\LAB 2-Micros\LAB 2-Micros\main.asm</FILE><LINE>183</LINE></ESPERA_DEC>
+  <ESPERA_OV><FILE>C:\Users\kevin\Documents\Atmel Studio\7.0\LAB 2-Micros\LAB 2-Micros\main.asm</FILE><LINE>208</LINE></ESPERA_OV>
+  <DELAY1><FILE>C:\Users\kevin\Documents\Atmel Studio\7.0\LAB 2-Micros\LAB 2-Micros\main.asm</FILE><LINE>227</LINE></DELAY1>
+ </LABELS>
+</ASSEMBLER_INFO>
