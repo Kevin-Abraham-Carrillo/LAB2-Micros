@@ -1,0 +1,93 @@
+Descripción
+
+Implementación de un contador hexadecimal de 4 bits utilizando el microcontrolador ATmega328P, con visualización en un display de 7 segmentos y control del período mediante botones.
+
+El sistema utiliza el Timer0 para generar una base de tiempo de 100 ms y un contador automático que incrementa cada 1 segundo.
+
+Funcionalidades
+
+Display de 7 segmentos muestra valores de 0 a F.
+
+Botón A0 incrementa el valor del display.
+
+Botón A1 decrementa el valor del display.
+
+Timer0 genera una base de tiempo de 100 ms.
+
+Cuatro LEDs muestran el contador automático en binario.
+
+Un LED de alarma cambia de estado cuando:
+
+CONTADOR == VALOR_DISPLAY
+
+
+Si el valor del display es 0, la alarma permanece apagada.
+
+Antirrebote implementado por software.
+
+Conexiones
+Display (cátodo común)
+
+Segmentos a–g → D0–D6
+
+Cátodo común → GND
+
+LEDs binarios
+
+Bit 0–3 → D8–D11
+
+Alarma
+
+LED alarma → A3
+
+Botones
+
+Incrementar → A0
+
+Decrementar → A1
+
+Los botones utilizan pull-ups internos.
+
+Lógica del Sistema
+
+Timer0 genera intervalos de 100 ms.
+
+Cada 10 intervalos se cumple 1 segundo.
+
+El contador automático incrementa cada segundo.
+
+Cuando el contador alcanza el valor seleccionado en el display:
+
+Se reinicia a 0.
+
+Se cambia el estado del LED de alarma.
+
+Los LEDs muestran el valor del contador en binario.
+
+Ejemplo
+
+Si el display muestra 3:
+
+0000
+0001
+0010
+0011  → Toggle alarma
+0000
+...
+
+
+El período total de la alarma es 2 × valor seleccionado.
+
+Conceptos Aplicados
+
+Configuración de puertos DDRx y PORTx.
+
+Uso de pull-ups internos.
+
+Temporización con Timer0.
+
+Conversión hexadecimal a 7 segmentos mediante tabla.
+
+Antirrebote por software.
+
+Comparación de registros en ensamblador.
